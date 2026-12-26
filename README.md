@@ -14,9 +14,11 @@ sudo dnf install ./termchess-1.0.0-1.noarch.rpm
 
 Arch
 
+rm -rf termchess-arch
 tar xzf termchess-arch.tar.gz
 cd termchess-arch
 makepkg -si
+termchess -s 3
 Play
 termchess
 
